@@ -1,4 +1,4 @@
-Welcome to the OrangeSunshine wiki!
+# Welcome to the OrangeSunshine wiki!
 
 This mod is for minecraft forge 1.16.5.
 
